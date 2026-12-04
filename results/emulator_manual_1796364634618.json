@@ -1,0 +1,118 @@
+{
+  "timestamp": "2026-12-04T13:10:34.619233",
+  "device": {
+    "os": "android",
+    "os_version": "CE2A.260420.051.A2",
+    "cpu_cores": 6
+  },
+  "config": {
+    "warmup": 10,
+    "iterations": 100,
+    "intra_op_threads": 2,
+    "timed_scope": "OrtValue.fromList + session.run + baca output (end-to-end sisi Dart, tanpa decode/resize)"
+  },
+  "image_count": 652,
+  "preprocess_ms_per_image": 38.81,
+  "results": [
+    {
+      "precision": "fp32",
+      "size_mb": 5.83,
+      "load_ms": 171.5,
+      "latency_ms_mean": 34.56,
+      "latency_ms_median": 33.56,
+      "latency_ms_p95": 51.41,
+      "latency_ms_min": 16.51,
+      "latency_ms_max": 82.28,
+      "rss_before_mb": 589.7,
+      "rss_after_load_mb": 609.0,
+      "rss_peak_mb": 636.8,
+      "accuracy": 0.931,
+      "accuracy_ci95_low": 0.9089,
+      "accuracy_ci95_high": 0.948,
+      "recall_per_class": {
+        "penggerek_batang": 0.9448,
+        "wereng_batang_cokelat": 0.9202,
+        "walang_sangit": 0.9755,
+        "bukan_hama": 0.8834
+      },
+      "eval_samples": 652,
+      "argmax_agreement_vs_fp32": 1.0,
+      "max_prob_diff_vs_fp32": 0.0
+    },
+    {
+      "precision": "fp16",
+      "size_mb": 2.939,
+      "load_ms": 71.0,
+      "latency_ms_mean": 29.8,
+      "latency_ms_median": 28.76,
+      "latency_ms_p95": 47.01,
+      "latency_ms_min": 12.08,
+      "latency_ms_max": 57.68,
+      "rss_before_mb": 621.3,
+      "rss_after_load_mb": 617.5,
+      "rss_peak_mb": 638.0,
+      "accuracy": 0.9294,
+      "accuracy_ci95_low": 0.9072,
+      "accuracy_ci95_high": 0.9467,
+      "recall_per_class": {
+        "penggerek_batang": 0.9448,
+        "wereng_batang_cokelat": 0.9202,
+        "walang_sangit": 0.9755,
+        "bukan_hama": 0.8773
+      },
+      "eval_samples": 652,
+      "argmax_agreement_vs_fp32": 0.9985,
+      "max_prob_diff_vs_fp32": 0.0142
+    },
+    {
+      "precision": "int8",
+      "size_mb": 1.829,
+      "load_ms": 98.8,
+      "latency_ms_mean": 32.11,
+      "latency_ms_median": 31.41,
+      "latency_ms_p95": 47.42,
+      "latency_ms_min": 15.67,
+      "latency_ms_max": 94.39,
+      "rss_before_mb": 617.3,
+      "rss_after_load_mb": 622.4,
+      "rss_peak_mb": 638.0,
+      "accuracy": 0.8942,
+      "accuracy_ci95_low": 0.8682,
+      "accuracy_ci95_high": 0.9155,
+      "recall_per_class": {
+        "penggerek_batang": 0.9632,
+        "wereng_batang_cokelat": 0.8834,
+        "walang_sangit": 0.9509,
+        "bukan_hama": 0.7791
+      },
+      "eval_samples": 652,
+      "argmax_agreement_vs_fp32": 0.9279,
+      "max_prob_diff_vs_fp32": 0.7328
+    },
+    {
+      "precision": "int16",
+      "size_mb": 3.114,
+      "load_ms": 101.9,
+      "latency_ms_mean": 32.61,
+      "latency_ms_median": 32.45,
+      "latency_ms_p95": 47.28,
+      "latency_ms_min": 17.34,
+      "latency_ms_max": 60.18,
+      "rss_before_mb": 615.9,
+      "rss_after_load_mb": 618.0,
+      "rss_peak_mb": 638.0,
+      "accuracy": 0.9264,
+      "accuracy_ci95_low": 0.9037,
+      "accuracy_ci95_high": 0.944,
+      "recall_per_class": {
+        "penggerek_batang": 0.9448,
+        "wereng_batang_cokelat": 0.9202,
+        "walang_sangit": 0.9693,
+        "bukan_hama": 0.8712
+      },
+      "eval_samples": 652,
+      "argmax_agreement_vs_fp32": 0.9923,
+      "max_prob_diff_vs_fp32": 0.1699
+    }
+  ]
+}

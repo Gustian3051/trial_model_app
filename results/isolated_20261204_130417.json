@@ -1,0 +1,243 @@
+{
+  "device": {
+    "model": "sdk_gphone64_x86_64",
+    "manufacturer": "Google",
+    "soc": "ranchu",
+    "abi": "x86_64",
+    "android": "17",
+    "sdk": "37",
+    "is_emulator": true
+  },
+  "args": {
+    "serial": "emulator-5554",
+    "variants": [
+      "fp32",
+      "fp16",
+      "int8",
+      "int16"
+    ],
+    "threads": [
+      2
+    ],
+    "iterations": 100,
+    "warmup": 10,
+    "repeats": 1,
+    "cooldown": 5,
+    "timeout": 900,
+    "out": "D:\\project\\penelitian\\app_example_model\\results"
+  },
+  "runs": [
+    {
+      "mode": "isolated_process",
+      "timestamp": "2026-12-04T13:01:02.903629",
+      "device": {
+        "os": "android",
+        "os_version": "CE2A.260420.051.A2",
+        "cpu_cores": 6
+      },
+      "config": {
+        "warmup": 10,
+        "iterations": 100,
+        "intra_op_threads": 2
+      },
+      "memory_mb": {
+        "rss_process_start": 419.6,
+        "rss_after_timing_images": 478.1,
+        "rss_after_model_load": 501.9,
+        "rss_after_warmup": 522.8,
+        "rss_max_sampled_during_timing": 538.0,
+        "rss_after_timing": 511.4,
+        "rss_peak_before_accuracy_pass": 544.8,
+        "model_load_delta": 23.8,
+        "inference_delta": 9.5
+      },
+      "precision": "fp32",
+      "size_mb": 5.83,
+      "load_ms": 145.2,
+      "latency_ms_mean": 33.55,
+      "latency_ms_median": 31.47,
+      "latency_ms_p95": 62.18,
+      "latency_ms_min": 13.62,
+      "latency_ms_max": 96.79,
+      "rss_before_mb": 419.6,
+      "rss_after_load_mb": 501.9,
+      "rss_peak_mb": 544.8,
+      "accuracy": 0.931,
+      "accuracy_ci95_low": 0.9089,
+      "accuracy_ci95_high": 0.948,
+      "recall_per_class": {
+        "penggerek_batang": 0.9448,
+        "wereng_batang_cokelat": 0.9202,
+        "walang_sangit": 0.9755,
+        "bukan_hama": 0.8834
+      },
+      "eval_samples": 652,
+      "argmax_agreement_vs_fp32": 1.0,
+      "max_prob_diff_vs_fp32": 0.0,
+      "repeat": 1,
+      "battery_before": {
+        "level": 100,
+        "temp_c": 25.0
+      }
+    },
+    {
+      "mode": "isolated_process",
+      "timestamp": "2026-12-04T13:02:04.437627",
+      "device": {
+        "os": "android",
+        "os_version": "CE2A.260420.051.A2",
+        "cpu_cores": 6
+      },
+      "config": {
+        "warmup": 10,
+        "iterations": 100,
+        "intra_op_threads": 2
+      },
+      "memory_mb": {
+        "rss_process_start": 420.7,
+        "rss_after_timing_images": 477.4,
+        "rss_after_model_load": 504.9,
+        "rss_after_warmup": 525.8,
+        "rss_max_sampled_during_timing": 538.4,
+        "rss_after_timing": 515.5,
+        "rss_peak_before_accuracy_pass": 543.3,
+        "model_load_delta": 27.5,
+        "inference_delta": 10.5
+      },
+      "precision": "fp16",
+      "size_mb": 2.939,
+      "load_ms": 167.5,
+      "latency_ms_mean": 31.61,
+      "latency_ms_median": 31.03,
+      "latency_ms_p95": 47.95,
+      "latency_ms_min": 15.59,
+      "latency_ms_max": 58.15,
+      "rss_before_mb": 420.7,
+      "rss_after_load_mb": 504.9,
+      "rss_peak_mb": 543.3,
+      "accuracy": 0.9294,
+      "accuracy_ci95_low": 0.9072,
+      "accuracy_ci95_high": 0.9467,
+      "recall_per_class": {
+        "penggerek_batang": 0.9448,
+        "wereng_batang_cokelat": 0.9202,
+        "walang_sangit": 0.9755,
+        "bukan_hama": 0.8773
+      },
+      "eval_samples": 652,
+      "argmax_agreement_vs_fp32": 0.9985,
+      "max_prob_diff_vs_fp32": 0.0142,
+      "repeat": 1,
+      "battery_before": {
+        "level": 100,
+        "temp_c": 25.0
+      }
+    },
+    {
+      "mode": "isolated_process",
+      "timestamp": "2026-12-04T13:03:06.932714",
+      "device": {
+        "os": "android",
+        "os_version": "CE2A.260420.051.A2",
+        "cpu_cores": 6
+      },
+      "config": {
+        "warmup": 10,
+        "iterations": 100,
+        "intra_op_threads": 2
+      },
+      "memory_mb": {
+        "rss_process_start": 420.5,
+        "rss_after_timing_images": 478.4,
+        "rss_after_model_load": 499.6,
+        "rss_after_warmup": 519.3,
+        "rss_max_sampled_during_timing": 532.6,
+        "rss_after_timing": 509.7,
+        "rss_peak_before_accuracy_pass": 538.6,
+        "model_load_delta": 21.2,
+        "inference_delta": 10.1
+      },
+      "precision": "int8",
+      "size_mb": 1.829,
+      "load_ms": 219.8,
+      "latency_ms_mean": 32.39,
+      "latency_ms_median": 31.96,
+      "latency_ms_p95": 47.88,
+      "latency_ms_min": 15.45,
+      "latency_ms_max": 83.42,
+      "rss_before_mb": 420.5,
+      "rss_after_load_mb": 499.6,
+      "rss_peak_mb": 538.6,
+      "accuracy": 0.8942,
+      "accuracy_ci95_low": 0.8682,
+      "accuracy_ci95_high": 0.9155,
+      "recall_per_class": {
+        "penggerek_batang": 0.9632,
+        "wereng_batang_cokelat": 0.8834,
+        "walang_sangit": 0.9509,
+        "bukan_hama": 0.7791
+      },
+      "eval_samples": 652,
+      "argmax_agreement_vs_fp32": 0.9279,
+      "max_prob_diff_vs_fp32": 0.7329,
+      "repeat": 1,
+      "battery_before": {
+        "level": 100,
+        "temp_c": 25.0
+      }
+    },
+    {
+      "mode": "isolated_process",
+      "timestamp": "2026-12-04T13:04:15.275283",
+      "device": {
+        "os": "android",
+        "os_version": "CE2A.260420.051.A2",
+        "cpu_cores": 6
+      },
+      "config": {
+        "warmup": 10,
+        "iterations": 100,
+        "intra_op_threads": 2
+      },
+      "memory_mb": {
+        "rss_process_start": 420.5,
+        "rss_after_timing_images": 479.0,
+        "rss_after_model_load": 495.5,
+        "rss_after_warmup": 517.1,
+        "rss_max_sampled_during_timing": 531.7,
+        "rss_after_timing": 509.4,
+        "rss_peak_before_accuracy_pass": 540.0,
+        "model_load_delta": 16.5,
+        "inference_delta": 13.9
+      },
+      "precision": "int16",
+      "size_mb": 3.114,
+      "load_ms": 208.1,
+      "latency_ms_mean": 36.03,
+      "latency_ms_median": 34.01,
+      "latency_ms_p95": 51.05,
+      "latency_ms_min": 17.11,
+      "latency_ms_max": 75.7,
+      "rss_before_mb": 420.5,
+      "rss_after_load_mb": 495.5,
+      "rss_peak_mb": 540.0,
+      "accuracy": 0.9264,
+      "accuracy_ci95_low": 0.9037,
+      "accuracy_ci95_high": 0.944,
+      "recall_per_class": {
+        "penggerek_batang": 0.9448,
+        "wereng_batang_cokelat": 0.9202,
+        "walang_sangit": 0.9693,
+        "bukan_hama": 0.8712
+      },
+      "eval_samples": 652,
+      "argmax_agreement_vs_fp32": 0.9923,
+      "max_prob_diff_vs_fp32": 0.1699,
+      "repeat": 1,
+      "battery_before": {
+        "level": 100,
+        "temp_c": 25.0
+      }
+    }
+  ]
+}

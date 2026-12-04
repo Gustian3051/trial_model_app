@@ -1,0 +1,5 @@
+precision,threads,repeat,size_mb,load_ms,latency_ms_median,latency_ms_p95,rss_after_model_load,rss_peak,model_load_delta,inference_delta,accuracy,accuracy_ci95_low,accuracy_ci95_high,argmax_agreement_vs_fp32,max_prob_diff_vs_fp32
+fp32,2,1,5.83,145.2,31.47,62.18,501.9,544.8,23.8,9.5,0.931,0.9089,0.948,1.0,0.0
+fp16,2,1,2.939,167.5,31.03,47.95,504.9,543.3,27.5,10.5,0.9294,0.9072,0.9467,0.9985,0.0142
+int8,2,1,1.829,219.8,31.96,47.88,499.6,538.6,21.2,10.1,0.8942,0.8682,0.9155,0.9279,0.7329
+int16,2,1,3.114,208.1,34.01,51.05,495.5,540.0,16.5,13.9,0.9264,0.9037,0.944,0.9923,0.1699
